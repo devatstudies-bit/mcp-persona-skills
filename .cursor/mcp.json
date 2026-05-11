@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "persona-skills": {
+      "command": "/Users/dev/Desktop/AI-Agent-Projects/mcp-persona-skills/.venv/bin/python",
+      "args": [
+        "/Users/dev/Desktop/AI-Agent-Projects/mcp-persona-skills/server.py"
+      ],
+      "env": {
+        "ANTHROPIC_API_KEY": "${ANTHROPIC_API_KEY}"
+      }
+    }
+  }
+}
